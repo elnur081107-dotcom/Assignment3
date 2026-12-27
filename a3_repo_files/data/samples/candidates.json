@@ -1,0 +1,13 @@
+{
+  "_id": {
+    "$oid": "665f1a000000000000000201"
+  },
+  "fullName": "Aigerim Sadykova",
+  "email": "aigerim.sadykova@example.com",
+  "city": "Astana",
+  "skills": [
+    "Java",
+    "SQL",
+    "MongoDB"
+  ]
+}

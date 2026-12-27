@@ -1,0 +1,27 @@
+{
+  "_id": {
+    "$oid": "665f1a000000000000000101"
+  },
+  "title": "Junior Java Developer",
+  "city": "Astana",
+  "status": "open",
+  "publishedAt": {
+    "$date": "2026-12-15T06:00:00Z"
+  },
+  "salary": {
+    "min": 300000,
+    "max": 450000
+  },
+  "skills": [
+    "Java",
+    "SQL",
+    "Git"
+  ],
+  "company": {
+    "_id": {
+      "$oid": "665f1a000000000000000001"
+    },
+    "name": "Steppe Software"
+  },
+  "applicationsCount": 37
+}

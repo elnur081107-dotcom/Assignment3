@@ -1,0 +1,32 @@
+{
+  "_id": {
+    "$oid": "665f1a000000000000000301"
+  },
+  "vacancy": {
+    "_id": {
+      "$oid": "665f1a000000000000000101"
+    },
+    "title": "Junior Java Developer",
+    "companyName": "Steppe Software"
+  },
+  "candidate": {
+    "_id": {
+      "$oid": "665f1a000000000000000201"
+    },
+    "fullName": "Aigerim Sadykova"
+  },
+  "status": "interview",
+  "coverLetter": "I have built two Java projects with a SQL database.",
+  "appliedAt": {
+    "$date": "2026-12-18T10:20:00Z"
+  },
+  "interviews": [
+    {
+      "scheduledAt": {
+        "$date": "2026-12-29T09:00:00Z"
+      },
+      "type": "technical",
+      "result": "pending"
+    }
+  ]
+}
